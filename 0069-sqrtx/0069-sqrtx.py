@@ -49,3 +49,23 @@ whose square is less than or equal to x.
 Time Complexity: O(log x)
 Space Complexity: O(1)
 """
+
+# === Revision Notes ===
+# Pattern: Binary Search on Answer
+#
+# Goal:
+#   Find the integer square root of x (floor value).
+#   We need the largest integer whose square is <= x.
+#
+# Method:
+#   - Initialize left = 0 and right = x.
+#   - Calculate mid and mid * mid.
+#   - If mid * mid == x, return mid immediately.
+#   - If mid * mid < x, mid is a valid candidate.
+#     Store it and search the right half for a larger valid answer.
+#   - If mid * mid > x, search the left half.
+#   - When the loop ends, return the stored candidate.
+#
+# Time Complexity: O(log x) — binary search on the answer range.
+# Space Complexity: O(1) — constant extra variables.
+# ======================

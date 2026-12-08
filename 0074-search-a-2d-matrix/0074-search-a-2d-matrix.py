@@ -17,3 +17,20 @@ class Solution:
                 left=mid+1
         return False
 
+# === Revision Notes ===
+# Pattern: Binary Search on a Virtual 1D Matrix
+#
+# Method:
+#   - Treat the m x n matrix as a sorted array of m*n elements.
+#   - The virtual search range is from 0 to (m*n)-1.
+#   - Convert mid into matrix coordinates:
+#       row = mid // n
+#       column = mid % n
+#   - Compare matrix[row][column] with target.
+#   - If the value is smaller, move left forward.
+#   - If the value is greater, move right backward.
+#
+# Time Complexity: O(log(M*N)) — binary search over all virtual positions.
+# Space Complexity: O(1) — no flattened matrix is created.
+# Assumption: Matrix is non-empty and globally sorted across rows.
+# ======================

@@ -26,3 +26,18 @@ class Solution:
                         right-=1
                         
         return triplets
+
+# === Revision Notes ===
+# Pattern: Sorting + Fixed Anchor + Two Pointers
+#
+# Method:
+#   - Sort the array to make two-pointer searching possible.
+#   - Fix one element as the anchor and search the remaining elements.
+#   - If the sum is less than zero, move left forward.
+#   - If the sum is greater than zero, move right backward.
+#   - If the sum is zero, store the triplet and move both pointers.
+#   - Skip duplicate anchor and pair values to avoid duplicate triplets.
+#
+# Time Complexity: O(N^2) — sorting plus one two-pointer scan per anchor.
+# Space Complexity: O(1) auxiliary, excluding output and sorting internals.
+# ======================

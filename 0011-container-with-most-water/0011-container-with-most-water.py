@@ -14,3 +14,19 @@ class Solution:
             else:
                 left+=1
         return max_area
+
+# === Revision Notes ===
+# Pattern: Two Pointers — Opposite Direction (Greedy)
+#
+# Method:
+#   - Start with left and right pointers at both ends of the array.
+#   - Calculate area = min(height[left], height[right]) * (right - left).
+#   - Update max_area whenever a larger area is found.
+#   - Move the pointer at the shorter boundary inward because the width
+#     decreases, so only a taller limiting boundary can improve the area.
+#   - If both heights are equal, moving either pointer is safe.
+#
+# Time Complexity: O(N) — both pointers move inward in a single pass.
+# Space Complexity: O(1) — constant extra variables.
+# Assumption: At least two non-negative heights.
+# ======================
