@@ -20,3 +20,15 @@ Structured Python solutions and complexity revision notes for core Data Structur
 Each directory contains:
 - `<problem-slug>.py`: Clean Python implementation with time/space complexity and revision notes.
 - `README.md`: Problem statement and constraints.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0162-find-peak-element](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0162-find-peak-element) |
+## Binary Search
+|  |
+| ------- |
+| [0162-find-peak-element](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0162-find-peak-element) |
+<!---LeetCode Topics End-->
