@@ -15,6 +15,7 @@ class Solution:
                 left=mid+1
         return ans
 
+
 """
 Approach: Binary Search on Answer
 
@@ -23,26 +24,29 @@ Find the integer square root of x (floor value).
 We need the largest integer whose square is <= x.
 
 Logic:
-1. Initialize left = 0 and right = x.
-2. Calculate mid and its square (mid * mid).
-3. If mid * mid == x:
-      Exact square root found. Return mid.
-4. If mid * mid < x:
-      mid is a potential answer.
-      Store mid in sqrt.
-      Search the right half for a larger valid answer.
-5. If mid * mid > x:
-      mid is too large.
-      Search the left half.
+1. Initialize left = 1 and right = x.
+2. Initialize ans = 1 to store the best valid answer.
+3. If x == 0, return 0.
+4. Calculate mid.
+5. Compare mid with x // mid:
+      If mid > x // mid:
+          mid is too large.
+          Search the left half.
+      Otherwise:
+          mid is a valid answer.
+          Store mid in ans.
+          Search the right half for a larger valid answer.
 
-Why store sqrt?
-When mid * mid < x, mid is a valid answer,
-but a larger valid answer might exist.
-So store it and continue searching.
+Why use x // mid?
+Instead of calculating mid * mid, we compare mid with x // mid
+to determine whether mid * mid is greater than x.
+
+Why store ans?
+When mid is a valid answer, a larger valid answer might still exist.
+So store mid and continue searching.
 
 When the loop ends:
-Return sqrt, which contains the largest integer
-whose square is less than or equal to x.
+Return ans, which stores the largest valid answer found.
 
 Time Complexity: O(log x)
 Space Complexity: O(1)
