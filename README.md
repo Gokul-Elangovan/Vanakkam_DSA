@@ -30,5 +30,14 @@ Each directory contains:
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0162-find-peak-element) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
