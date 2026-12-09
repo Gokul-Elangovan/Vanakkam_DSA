@@ -9,10 +9,10 @@ Structured Python solutions, complexity analysis, and pattern-based revision not
 ## Quick Navigation
 
 - [1. Two Pointers (9)](#1-two-pointers)
-- [2. Binary Search (8)](#2-binary-search)
+- [2. Binary Search (9)](#2-binary-search)
 - [3. Sliding Window (3)](#3-sliding-window)
 - [4. Hash Map & Frequency Counting (2)](#4-hash-map--frequency-counting)
-- [5. Sorting & Array Manipulation (2)](#5-sorting--array-manipulation)
+- [5. Sorting & Array Manipulation (1)](#5-sorting--array-manipulation)
 
 ---
 
