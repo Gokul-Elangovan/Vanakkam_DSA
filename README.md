@@ -2,7 +2,7 @@
 
 Structured Python solutions, complexity analysis, and pattern-based revision notes for Data Structures & Algorithms interview preparation.
 
-**Total Problems:** 24 ÃÂÃÂÃÂÃÂ· **Primary Language:** Python
+**Total Problems:** 24 ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ· **Primary Language:** Python
 
 ---
 
@@ -20,9 +20,9 @@ Structured Python solutions, complexity analysis, and pattern-based revision not
 
 | # | Problem | LeetCode Topics | Time | Space | Revision Note |
 |---|---|---|---|---|---|
-| 0011 | [Container With Most Water](./0011-container-with-most-water/) | `Array`, `Two Pointers`, `Greedy` | `O(n)` | `O(1)` | Shrink from the shorter wall inward to maximize width ÃÂÃÂÃÂÃÂ min-height. |
-| 0015 | [3Sum](./0015-3sum/) | `Array`, `Two Pointers`, `Sorting` | `O(nÃÂÃÂÃÂÃÂ²)` | `O(1)` | Sort, fix `i`, run 2-pointer pair sum while skipping duplicates. |
-| 0018 | [4Sum](./0018-4sum/) | `Array`, `Two Pointers`, `Sorting` | `O(nÃÂÃÂÃÂÃÂ³)` | `O(1)` | Sort, fix `i` and `j`, run 2-pointer pair sum with duplicate skipping. |
+| 0011 | [Container With Most Water](./0011-container-with-most-water/) | `Array`, `Two Pointers`, `Greedy` | `O(n)` | `O(1)` | Shrink from the shorter wall inward to maximize width ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ min-height. |
+| 0015 | [3Sum](./0015-3sum/) | `Array`, `Two Pointers`, `Sorting` | `O(nÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ²)` | `O(1)` | Sort, fix `i`, run 2-pointer pair sum while skipping duplicates. |
+| 0018 | [4Sum](./0018-4sum/) | `Array`, `Two Pointers`, `Sorting` | `O(nÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ³)` | `O(1)` | Sort, fix `i` and `j`, run 2-pointer pair sum with duplicate skipping. |
 | 0026 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/) | `Array`, `Two Pointers` | `O(n)` | `O(1)` | Slow-fast pointers overwrite unique elements in place. |
 | 0042 | [Trapping Rain Water](./0042-trapping-rain-water/) | `Array`, `Two Pointers`, `Stack`, `DP` | `O(n)` | `O(1)` | Track `left_max` and `right_max`; advance the smaller boundary. |
 | 0075 | [Sort Colors](./0075-sort-colors/) | `Array`, `Two Pointers`, `Sorting` | `O(n)` | `O(1)` | Dutch National Flag 3-way partitioning (`low`, `mid`, `high`). |
@@ -39,8 +39,8 @@ Structured Python solutions, complexity analysis, and pattern-based revision not
 | 0033 | [Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array/) | `Array`, `Binary Search` | `O(log n)` | `O(1)` | Identify which half is sorted, then check if `target` lies inside it. |
 | 0034 | [Find First and Last Position](./0034-find-first-and-last-position-of-element-in-sorted-array/) | `Array`, `Binary Search` | `O(log n)` | `O(1)` | Run two biased binary searches: left-bound and right-bound. |
 | 0035 | [Search Insert Position](./0035-search-insert-position/) | `Array`, `Binary Search` | `O(log n)` | `O(1)` | Classic lower-bound search; `left` lands on the insertion index. |
-| 0069 | [Sqrt(x)](./0069-sqrtx/) | `Math`, `Binary Search` | `O(log x)` | `O(1)` | Binary search on answer space `[0, x]` for largest `midÃÂÃÂÃÂÃÂ² <= x`. |
-| 0074 | [Search a 2D Matrix](./0074-search-a-2d-matrix/) | `Array`, `Binary Search`, `Matrix` | `O(log(mÃÂÃÂÃÂÃÂ·n))` | `O(1)` | Map 1D index `mid` to 2D `(mid // cols, mid % cols)`. |
+| 0069 | [Sqrt(x)](./0069-sqrtx/) | `Math`, `Binary Search` | `O(log x)` | `O(1)` | Binary search on answer space `[0, x]` for largest `midÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ² <= x`. |
+| 0074 | [Search a 2D Matrix](./0074-search-a-2d-matrix/) | `Array`, `Binary Search`, `Matrix` | `O(log(mÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ·n))` | `O(1)` | Map 1D index `mid` to 2D `(mid // cols, mid % cols)`. |
 | 0153 | [Find Minimum in Rotated Sorted Array](./0153-find-minimum-in-rotated-sorted-array/) | `Array`, `Binary Search` | `O(log n)` | `O(1)` | Compare `nums[mid]` with `nums[right]` to discard the sorted half. |
 | 0162 | [Find Peak Element](./0162-find-peak-element/) | `Array`, `Binary Search` | `O(log n)` | `O(1)` | Follow the ascending slope (`nums[mid] < nums[mid+1]` -> `left = mid + 1`). |
 | 0278 | [First Bad Version](./0278-first-bad-version/) | `Binary Search`, `Interactive` | `O(log n)` | `O(1)` | Lower-bound binary search on monotonic `isBadVersion` predicate. |
@@ -63,7 +63,7 @@ Structured Python solutions, complexity analysis, and pattern-based revision not
 | # | Problem | LeetCode Topics | Time | Space | Revision Note |
 |---|---|---|---|---|---|
 | 0001 | [Two Sum](./0001-two-sum/) | `Array`, `Hash Table` | `O(n)` | `O(n)` | Single-pass complement lookup (`target - num`) in a hash map. |
-| ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ | [Count Frequency](./count-frequency/) | `String`, `Hash Table` | `O(n)` | `O(k)` | Fundamental dictionary frequency counting pattern. |
+| ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ | [Count Frequency](./count-frequency/) | `String`, `Hash Table` | `O(n)` | `O(k)` | Fundamental dictionary frequency counting pattern. |
 
 ---
 
@@ -78,8 +78,8 @@ Structured Python solutions, complexity analysis, and pattern-based revision not
 ## Repository Structure
 
 Each problem folder contains:
-- `<problem-slug>.py` ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Clean Python solution with time/space complexity and revision notes.
-- `README.md` ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Problem description, examples, and constraints.
+- `<problem-slug>.py` ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Clean Python solution with time/space complexity and revision notes.
+- `README.md` ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Problem description, examples, and constraints.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics

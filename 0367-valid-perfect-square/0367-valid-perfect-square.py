@@ -16,3 +16,19 @@ class Solution:
                 left=mid+1
         
         return False
+
+# === Revision Notes ===
+# Pattern: Binary Search on Answer (Integer Square Root)
+#
+# Method:
+#   - Initialize left = 0 and right = num.
+#   - Find mid and calculate its square (mid * mid).
+#   - If the square equals num, return True.
+#   - If the square is greater than num, move right to mid-1.
+#   - If the square is smaller than num, move left to mid+1.
+#   - If no matching square is found, return False.
+#
+# Time Complexity: O(log N) â Search space is reduced by half
+#                  in every iteration.
+# Space Complexity: O(1) â Only constant extra variables are used.
+# ======================
