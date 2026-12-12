@@ -19,3 +19,18 @@ class Solution:
                 left += 1
 
         return []
+
+# === Revision Notes ===
+# Pattern: Sorting + Two Pointers
+#
+# Method:
+#   - Store (number, original_index) pairs.
+#   - Sort pairs based on number.
+#   - Initialize left and right pointers.
+#   - If sum == target, return original indices.
+#   - If sum > target, decrement right.
+#   - If sum < target, increment left.
+#
+# Time Complexity: O(n log n)
+# Space Complexity: O(n)
+# ======================
