@@ -17,3 +17,24 @@ class Solution:
                 stack.append(int(ch))
 
         return sum(stack)
+
+# === Revision Notes ===
+# Pattern: Stack
+#
+# Method:
+#   - Create an empty stack.
+#   - Iterate through operations.
+#   - C: Remove the last element using pop().
+#   - D: Double the last element and append.
+#   - +: Add the last two elements and append.
+#   - Otherwise, convert the operation to int and append.
+#   - Return sum(stack).
+#
+# Problem Faced:
+#   - Tried converting operations to integers initially.
+#   - Special commands caused ValueError.
+#   - Moved integer conversion into the final else condition.
+#
+# Time Complexity: O(n)
+# Space Complexity: O(n)
+# ======================
