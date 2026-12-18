@@ -3,7 +3,7 @@
 
 A collection of **Python solutions to LeetCode problems**, organized by problem number and DSA category. This repository documents my journey of learning Data Structures and Algorithms, improving problem-solving skills, and preparing for coding interviews.
 
-## 📚 Problem Index
+## ð Problem Index
 
 | # | Problem | Topics |
 |---:|---|---|
@@ -42,7 +42,7 @@ A collection of **Python solutions to LeetCode problems**, organized by problem 
 
 ---
 
-## 🗂️ Browse by Category
+## ðï¸ Browse by Category
 
 ### 1. Arrays
 
@@ -138,35 +138,51 @@ A collection of **Python solutions to LeetCode problems**, organized by problem 
 
 ---
 
-## 📁 Repository Structure
+## ð Repository Structure
 
 Each problem has its own directory containing the Python solution and a problem-specific README.
 
 ```text
 Vanakkam_DSA/
-│
-├── 0001-two-sum/
-│   ├── 0001-two-sum.py
-│   └── README.md
-│
-├── 0020-valid-parentheses/
-│   ├── 0020-valid-parentheses.py
-│   └── README.md
-│
-├── ...
-│
-├── stats.json
-└── README.md
+â
+âââ 0001-two-sum/
+â   âââ 0001-two-sum.py
+â   âââ README.md
+â
+âââ 0020-valid-parentheses/
+â   âââ 0020-valid-parentheses.py
+â   âââ README.md
+â
+âââ ...
+â
+âââ stats.json
+âââ README.md
 ```
 
-## 💻 Language
+## ð» Language
 
 - Python
 
-## 🎯 Goal
+## ð¯ Goal
 
 Consistently practice DSA, understand different problem-solving patterns, analyze time and space complexity, and strengthen coding interview preparation.
 
 ---
 
-**Keep Learning. Keep Solving. Vanakkam! 🙏**
+**Keep Learning. Keep Solving. Vanakkam! ð**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0150-evaluate-reverse-polish-notation) |
+## Math
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0150-evaluate-reverse-polish-notation) |
+## Stack
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0150-evaluate-reverse-polish-notation) |
+<!---LeetCode Topics End-->
