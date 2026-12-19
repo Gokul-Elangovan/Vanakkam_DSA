@@ -3,7 +3,7 @@
 
 A collection of **Python solutions to LeetCode problems**, organized by problem number and DSA category. This repository documents my journey of learning Data Structures and Algorithms, improving problem-solving skills, and preparing for coding interviews.
 
-## ð Problem Index
+## Ã°ÂÂÂ Problem Index
 
 | # | Problem | Topics |
 |---:|---|---|
@@ -42,7 +42,7 @@ A collection of **Python solutions to LeetCode problems**, organized by problem 
 
 ---
 
-## ðï¸ Browse by Category
+## Ã°ÂÂÂÃ¯Â¸Â Browse by Category
 
 ### 1. Arrays
 
@@ -138,38 +138,38 @@ A collection of **Python solutions to LeetCode problems**, organized by problem 
 
 ---
 
-## ð Repository Structure
+## Ã°ÂÂÂ Repository Structure
 
 Each problem has its own directory containing the Python solution and a problem-specific README.
 
 ```text
 Vanakkam_DSA/
-â
-âââ 0001-two-sum/
-â   âââ 0001-two-sum.py
-â   âââ README.md
-â
-âââ 0020-valid-parentheses/
-â   âââ 0020-valid-parentheses.py
-â   âââ README.md
-â
-âââ ...
-â
-âââ stats.json
-âââ README.md
+Ã¢ÂÂ
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0001-two-sum/
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0001-two-sum.py
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
+Ã¢ÂÂ
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0020-valid-parentheses/
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0020-valid-parentheses.py
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
+Ã¢ÂÂ
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ ...
+Ã¢ÂÂ
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ stats.json
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
 ```
 
-## ð» Language
+## Ã°ÂÂÂ» Language
 
 - Python
 
-## ð¯ Goal
+## Ã°ÂÂÂ¯ Goal
 
 Consistently practice DSA, understand different problem-solving patterns, analyze time and space complexity, and strengthen coding interview preparation.
 
 ---
 
-**Keep Learning. Keep Solving. Vanakkam! ð**
+**Keep Learning. Keep Solving. Vanakkam! Ã°ÂÂÂ**
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -185,4 +185,12 @@ Consistently practice DSA, understand different problem-solving patterns, analyz
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0150-evaluate-reverse-polish-notation) |
+## Two Pointers
+|  |
+| ------- |
+| [4264-first-matching-character-from-both-ends](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/4264-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [4264-first-matching-character-from-both-ends](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/4264-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
