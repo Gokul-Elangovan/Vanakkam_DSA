@@ -3,7 +3,7 @@
 
 A collection of **Python solutions to LeetCode problems**, organized by problem number and DSA category. This repository documents my journey of learning Data Structures and Algorithms, improving problem-solving skills, and preparing for coding interviews.
 
-## Ã°ÂÂÂ Problem Index
+## ÃÂ°ÃÂÃÂÃÂ Problem Index
 
 | # | Problem | Topics |
 |---:|---|---|
@@ -42,7 +42,7 @@ A collection of **Python solutions to LeetCode problems**, organized by problem 
 
 ---
 
-## Ã°ÂÂÂÃ¯Â¸Â Browse by Category
+## ÃÂ°ÃÂÃÂÃÂÃÂ¯ÃÂ¸ÃÂ Browse by Category
 
 ### 1. Arrays
 
@@ -138,38 +138,38 @@ A collection of **Python solutions to LeetCode problems**, organized by problem 
 
 ---
 
-## Ã°ÂÂÂ Repository Structure
+## ÃÂ°ÃÂÃÂÃÂ Repository Structure
 
 Each problem has its own directory containing the Python solution and a problem-specific README.
 
 ```text
 Vanakkam_DSA/
-Ã¢ÂÂ
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0001-two-sum/
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0001-two-sum.py
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
-Ã¢ÂÂ
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0020-valid-parentheses/
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ 0020-valid-parentheses.py
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
-Ã¢ÂÂ
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ ...
-Ã¢ÂÂ
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ stats.json
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ README.md
+ÃÂ¢ÃÂÃÂ
+ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ 0001-two-sum/
+ÃÂ¢ÃÂÃÂ   ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ 0001-two-sum.py
+ÃÂ¢ÃÂÃÂ   ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ README.md
+ÃÂ¢ÃÂÃÂ
+ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ 0020-valid-parentheses/
+ÃÂ¢ÃÂÃÂ   ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ 0020-valid-parentheses.py
+ÃÂ¢ÃÂÃÂ   ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ README.md
+ÃÂ¢ÃÂÃÂ
+ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ ...
+ÃÂ¢ÃÂÃÂ
+ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ stats.json
+ÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂÃÂ¢ÃÂÃÂ README.md
 ```
 
-## Ã°ÂÂÂ» Language
+## ÃÂ°ÃÂÃÂÃÂ» Language
 
 - Python
 
-## Ã°ÂÂÂ¯ Goal
+## ÃÂ°ÃÂÃÂÃÂ¯ Goal
 
 Consistently practice DSA, understand different problem-solving patterns, analyze time and space complexity, and strengthen coding interview preparation.
 
 ---
 
-**Keep Learning. Keep Solving. Vanakkam! Ã°ÂÂÂ**
+**Keep Learning. Keep Solving. Vanakkam! ÃÂ°ÃÂÃÂÃÂ**
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -180,6 +180,7 @@ Consistently practice DSA, understand different problem-solving patterns, analyz
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Stack
 |  |
