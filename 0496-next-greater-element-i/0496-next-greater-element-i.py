@@ -6,9 +6,13 @@ class Solution:
 
         for num in nums2:
 
-            while stack and num > stack[-1]:
-                mapping[stack.pop()] = num
+            while stack and num>stack[-1]:
+                value=stack.pop()
 
+                mapping[value]=num
             stack.append(num)
-
-        return [mapping.get(num, -1) for num in nums1]
+            
+        result=[]
+        for num in nums1:
+            result.append(mapping.get(num,-1))        
+        return result
