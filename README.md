@@ -2,26 +2,6 @@
 
 Categorized tracker of solved LeetCode problems and practice scripts in this repository. Each problem folder contains the problem statement (`README.md`) and the Python solution with revision notes.
 
-> **Repository Status:** **54** LeetCode problem folders (**53 solved** matching LeetCode profile `Gokul_Elangovan` + 1 incomplete stub: `0912-sort-an-array`, not yet submitted on LeetCode) and 2 local practice scripts in `Practice_codes/`. *(1 problem currently attempting on LeetCode: `#415 Add Strings`.)*
->
-> **Solved Breakdown (LeetCode):** **33 Easy** · **19 Medium** · **1 Hard** *(Total Solved: 53)*
->
-> **Folder Breakdown:** **33 Easy** · **20 Medium** · **1 Hard** *(Total Folders: 54)*
-
-## Category Summary
-
-| Category | Count |
-| --- | :---: |
-| [Two Pointers](#two-pointers) | 13 |
-| [Sliding Window](#sliding-window) | 3 |
-| [Binary Search](#binary-search) | 11 |
-| [Stack](#stack) | 8 |
-| [Hashing](#hashing) | 8 |
-| [Arrays](#arrays) | 6 |
-| [Strings](#strings) | 2 |
-| [Math & Random](#math--random) | 3 |
-| [Practice](#practice) | 2 scripts |
-
 ---
 
 ## Two Pointers
